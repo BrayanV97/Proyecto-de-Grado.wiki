@@ -1,0 +1,1 @@
+En el siguiente espacio se presenta el analisis de datos realizado al conjunto de datos denominado Inventario_Nacional_Gases_Efecto_Invernadero_20251118 y la app creada para el seguimiento de los GEI en Colombia
